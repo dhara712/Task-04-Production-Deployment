@@ -1,0 +1,16 @@
+# Safe Placeholder Template for Terraform Variables
+# Copy to `terraform.tfvars` locally if running `terraform plan`.
+# NEVER put real API tokens, passwords, or secrets in this example file.
+
+cloudflare_account_id    = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+pages_project_name       = "interntrack-prod"
+production_branch        = "main"
+
+supabase_organization_id = "YOUR_SUPABASE_ORG_ID"
+supabase_project_name    = "interntrack-db"
+supabase_region          = "ap-south-1"
+supabase_instance_size   = "micro"
+supabase_db_password     = "REPLACE_WITH_STRONG_LOCAL_DB_PASSWORD"
+
+vite_supabase_url        = "https://YOUR_PROJECT_REF.supabase.co"
+vite_supabase_anon_key   = "YOUR_SUPABASE_PUBLIC_ANON_KEY"
